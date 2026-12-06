@@ -1,1 +1,119 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Orrvix — Run your business. Not your software.</title><link rel="stylesheet" href="style.css"></head><body><header><a href="#home"><img src="logo.svg" alt="Orrvix"></a><nav><a href="features.html">Features</a><a href="industries.html">Industries</a><a href="#pricing">Pricing</a><a href="#about">About</a><a href="#faq">FAQ</a><a href="contact.html">Contact</a></nav></header><main><section id="home" class="hero"><div><small> SERVICE BUSINESS MANAGEMENT · PREVIEW</small><h1>Run your business.<br>Not your software.</h1><p>Manage jobs, schedules, customers and teams in one connected workspace.</p><a class="button" href="#pricing">Explore plans</a><p class="note">Currently in development. Public registration is not open.</p></div><aside><small>ILLUSTRATIVE DASHBOARD</small><h2>Your business at a glance</h2><div class="grid"><article>Jobs today<strong>08</strong></article><article>Upcoming visits<strong>12</strong></article></div><h3>Today's schedule</h3><div class="bar"></div>Morning service visit<div class="bar short"></div>Afternoon appointment</aside></section><section id="features"><h2>Less juggling. More getting things done.</h2><div class="grid"><article><h3>Jobs</h3><p>Organize jobs and track progress.</p></article><article><h3>Scheduling</h3><p>Coordinate appointments and assignments.</p></article><article><h3>Customers</h3><p>Keep customer records together.</p></article><article><h3>Teams</h3><p>Manage employees and role-based access.</p></article><article><h3>Multiple companies</h3><p>Separate workspaces with authorized portfolio views.</p></article><article><h3>Reporting</h3><p>Understand operational activity.</p></article></div></section><section id="industries" class="dark"><h2>Built for service businesses.</h2><div class="grid"><article>HVAC</article><article>Plumbing</article><article>Cleaning</article><article>Landscaping</article><article>Mobile automotive</article><article>General field services</article></div></section><section id="pricing"><small>PLANNED LAUNCH PRICING</small><h2>Choose the plan that fits your team.</h2><fieldset style="border:0;padding:0;margin:16px 0"><legend>Billing frequency</legend><label><input type="radio" name="billing" value="monthly" checked> Monthly</label> <label><input type="radio" name="billing" value="annual"> Annual (save 25%)</label></fieldset><p>14-day trial planned. No card required. Save 25% with annual billing.</p><div class="grid"><article><h3>Solo</h3><strong data-month="9.99" data-year="89.91">$9.99<small>/mo</small></strong><p>Owner only</p><p>Annual: $89.91</p><p>Founding first year: $59.94</p></article><article><h3>Starter</h3><strong data-month="29" data-year="261">$29<small>/mo</small></strong><p>Up to 3 employees</p><p>Annual: $261</p><p>Founding first year: $174</p></article><article><h3>Professional</h3><strong data-month="79" data-year="711">$79<small>/mo</small></strong><p>Up to 15 employees</p><p>Annual: $711</p><p>Founding first year: $474</p></article><article><h3>Business</h3><strong data-month="149" data-year="1,341">$149<small>/mo</small></strong><p>Unlimited employees</p><p>Annual: $1,341</p><p>Founding first year: $894</p></article></div><p>Founding offer planned for the first 100 annual paying businesses: 50% off the first year compared with 12 monthly payments. Standard annual renewal applies.</p></section><section id="about" class="dark"><h2>Built around the work you do.</h2><p>Orrvix is being developed to help service businesses spend less time managing software and more time serving customers.</p></section><section id="faq"><h2>Frequently asked questions</h2><details><summary>Can I manage multiple companies?</summary><p>Separate company workspaces with authorized combined portfolio views are supported in development.</p></details><details><summary>When can I sign up?</summary><p>Public registration is planned after beta testing.</p></details><details><summary>Is there a mobile app?</summary><p>Android development is underway; native apps are not publicly available.</p></details><details><summary>Can I cancel?</summary><p>Cancellation through the billing portal is planned. Final terms will be published before launch.</p></details></section></main><footer>Orrvix · Development preview. <a href="contact.html">Contact us</a> · Legal policies will be published before launch.</footer><script>document.querySelectorAll('input[name=billing]').forEach(input=>input.addEventListener('change',()=>{document.querySelectorAll('[data-month]').forEach(price=>{price.textContent='</html>+(input.value==='annual'?price.dataset.year:price.dataset.month);const unit=document.createElement('small');unit.textContent=input.value==='annual'?'/yr':'/mo';price.append(unit)})}));</script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="Orrvix brings jobs, scheduling, customers and teams into one workspace for U.S. service businesses.">
+  <meta property="og:title" content="Orrvix | Service business management">
+  <meta property="og:description" content="Orrvix brings jobs, scheduling, customers and teams into one workspace for U.S. service businesses.">
+  <title>Orrvix | Service business management</title>
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="pricing.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <a href="index.html"><img src="logo.svg" alt="Orrvix home" width="150" height="56"></a>
+  <nav aria-label="Main navigation">
+    <a href="features.html">Features</a>
+    <a href="industries.html">Industries</a>
+    <a href="index.html#pricing">Pricing</a>
+    <a href="index.html#faq">FAQ</a>
+    <a class="button" href="contact.html#demo">Request a demo</a>
+  </nav>
+</header>
+<main id="main">
+<section class="hero">
+  <div>
+    <p class="eyebrow">Service business management</p>
+    <h1>Run your business.<br>Not your software.</h1>
+    <p class="intro">Keep customers, jobs, schedules and teams in one workspace, from the first service call to the day's last appointment.</p>
+    <div class="actions">
+      <a class="button" href="contact.html#demo">Request a demo</a>
+      <a class="button secondary" href="#pricing">Explore plans</a>
+    </div>
+    <p class="note">Orrvix is preparing for an invite-only beta for U.S. service businesses.</p>
+  </div>
+</section>
+<section id="features">
+  <h2>Manage the work from call to appointment</h2>
+  <div class="grid">
+    <article><h3>Customers and services</h3><p>Keep customer details and your service catalog together.</p></article>
+    <article><h3>Jobs and scheduling</h3><p>Create jobs, schedule visits and assign employees.</p></article>
+    <article><h3>Team management</h3><p>Manage employee records and workspace roles as your team grows.</p></article>
+  </div>
+  <p><a class="text-link" href="features.html">Explore the platform →</a></p>
+</section>
+<section id="industries" class="dark">
+  <h2>Built for service businesses</h2>
+  <div class="grid industry-grid">
+    <a class="industry-link" href="hvac.html">HVAC <span aria-hidden="true">↗</span></a>
+    <a class="industry-link" href="plumbing.html">Plumbing <span aria-hidden="true">↗</span></a>
+    <a class="industry-link" href="cleaning.html">Cleaning <span aria-hidden="true">↗</span></a>
+    <a class="industry-link" href="landscaping.html">Landscaping <span aria-hidden="true">↗</span></a>
+    <a class="industry-link" href="mobile-automotive.html">Mobile automotive <span aria-hidden="true">↗</span></a>
+    <a class="industry-link" href="field-services.html">Field services <span aria-hidden="true">↗</span></a>
+  </div>
+</section>
+<section id="pricing">
+  <p class="eyebrow">Planned launch pricing · USD per company</p>
+  <h2>Choose a plan that fits your team</h2>
+  <p>A 14-day trial with no card required is planned for launch.</p>
+  <fieldset id="billing-frequency" class="billing" hidden>
+    <legend>Billing frequency</legend>
+    <label><input type="radio" name="billing" value="monthly" checked> Monthly</label>
+    <label><input type="radio" name="billing" value="annual"> Annual · save 25%</label>
+  </fieldset>
+  <p id="billing-status" class="visually-hidden" role="status"></p>
+  <div class="grid plan-grid">
+    <article class="plan">
+      <h3>Solo</h3>
+      <p>Owner only</p>
+      <p class="plan-price"><strong data-month="9.99" data-year="89.91">$9.99</strong> <span data-period>/ month</span></p>
+      <p>$89.91 billed annually at the standard rate.</p>
+      <p><b>$59.94</b> founding first year.</p>
+    </article>
+    <article class="plan">
+      <h3>Starter</h3>
+      <p>Up to 3 employees</p>
+      <p class="plan-price"><strong data-month="29" data-year="261">$29</strong> <span data-period>/ month</span></p>
+      <p>$261 billed annually at the standard rate.</p>
+      <p><b>$174</b> founding first year.</p>
+    </article>
+    <article class="plan">
+      <h3>Professional</h3>
+      <p>Up to 15 employees</p>
+      <p class="plan-price"><strong data-month="79" data-year="711">$79</strong> <span data-period>/ month</span></p>
+      <p>$711 billed annually at the standard rate.</p>
+      <p><b>$474</b> founding first year.</p>
+    </article>
+    <article class="plan">
+      <h3>Business</h3>
+      <p>Unlimited employees</p>
+      <p class="plan-price"><strong data-month="149" data-year="1,341">$149</strong> <span data-period>/ month</span></p>
+      <p>$1,341 billed annually at the standard rate.</p>
+      <p><b>$894</b> founding first year.</p>
+    </article>
+  </div>
+  <p class="offer"><b>Founding customer offer.</b> The first 100 qualifying businesses on annual plans are slated to receive 50% off twelve monthly payments in their first year. Standard annual pricing applies at renewal.</p>
+</section>
+<section id="availability" class="dark">
+  <h2>See how Orrvix could fit your business</h2>
+  <p>Public registration is currently closed. Tell us what kind of work you do and ask about a demo or beta availability.</p>
+  <a class="button" href="contact.html#demo">Request a demo</a>
+</section>
+<section id="faq">
+  <h2>Frequently asked questions</h2>
+  <details><summary>When can I sign up?</summary><p>Orrvix is preparing for an invite-only beta for U.S. businesses. Contact us for availability.</p></details>
+  <details><summary>How does annual pricing work?</summary><p>Standard annual pricing is 25% below twelve monthly payments. The planned founding offer has a separate first-year price and renews at the standard annual rate.</p></details>
+  <details><summary>Can I manage multiple companies?</summary><p>Orrvix is designed around separate workspaces for each company. Planned subscription prices are per company.</p></details>
+</section>
+</main>
+<footer class="site-footer">
+  <p>Orrvix by DeVs Enterprises LLC · Austin, Texas</p>
+  <p><a href="contact.html">Contact</a> · <a href="index.html#availability">Availability</a></p>
+</footer>
+</body>
+</html>
